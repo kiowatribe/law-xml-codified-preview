@@ -15,11 +15,11 @@
     <history-start>2023-12-12</history-start>
     <build xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
       <repositories>
-        <repository name="kiowatribe/law-xml" commit="bcbf76979171ae6f70214fb6fcb7adab84589281"/>
+        <repository name="kiowatribe/law-xml" commit="9defd054c64effa76caa6827dbe0a282ee172918"/>
       </repositories>
-      <platform version="2.19.5.dev402" reproducible="false"/>
-      <build-date>2026-09-09</build-date>
-      <codified-date>2026-07-28</codified-date>
+      <platform version="2.23.6" reproducible="false"/>
+      <build-date>2026-11-27</build-date>
+      <codified-date>2026-10-24</codified-date>
     </build>
   </meta>
   <xi:include href="./us/nsn/kiowa/council/constitution/index.xml"/>
